@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hm-title hm-desc">
   <title id="hm-title">GitHub contributions for @AshishRaunakThakur</title>
-  <desc id="hm-desc">390 contributions from 28 Dec 2025 to 31 Dec 2026: 150 active days, longest streak 28 days, busiest day 33 contributions on 25 Nov 2026. Source: GitHub GraphQL API, snapshot 31 Dec 2026.</desc>
+  <desc id="hm-desc">390 contributions from 28 Dec 2025 to 1 Jan 2027: 150 active days, longest streak 28 days, busiest day 33 contributions on 25 Nov 2026. Source: GitHub GraphQL API, snapshot 31 Dec 2026.</desc>
   <defs>
     <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/>
@@ -32,12 +32,12 @@
     <g transform="translate(610 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">CONTRIBUTIONS</text>
       <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">390</text>
-      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">Dec 2025 – Dec 2026</text>
+      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">Dec 2025 – Jan 2027</text>
     </g>
     <g transform="translate(760 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">ACTIVE DAYS</text>
       <text class="hm-serif" y="44" font-size="36" font-weight="300" fill="#F8F0F3">150</text>
-      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">of 369 days</text>
+      <text class="hm-mono" y="64" font-size="9.5" fill="#B6A3AC">of 370 days</text>
     </g>
     <g transform="translate(910 58)">
       <text class="hm-mono" font-size="10" letter-spacing="1.8" fill="#C77B9B">LONGEST STREAK</text>
@@ -51,7 +51,7 @@
     </g>
   </g>
 
-  <g class="hm-mono" font-size="10.5" fill="#B6A3AC"><text x="118" y="170">Jan</text><text x="213" y="170">Feb</text><text x="289" y="170">Mar</text><text x="365" y="170">Apr</text><text x="441" y="170">May</text><text x="536" y="170">Jun</text><text x="612" y="170">Jul</text><text x="688" y="170">Aug</text><text x="783" y="170">Sep</text><text x="859" y="170">Oct</text><text x="954" y="170">Nov</text><text x="1030" y="170">Dec</text></g>
+  <g class="hm-mono" font-size="10.5" fill="#B6A3AC"><text x="118" y="170">Jan</text><text x="213" y="170">Feb</text><text x="289" y="170">Mar</text><text x="365" y="170">Apr</text><text x="441" y="170">May</text><text x="536" y="170">Jun</text><text x="612" y="170">Jul</text><text x="688" y="170">Aug</text><text x="783" y="170">Sep</text><text x="859" y="170">Oct</text><text x="954" y="170">Nov</text><text x="1030" y="170">Dec</text><text x="1106" y="170">Jan</text></g>
   <g class="hm-mono" font-size="10" fill="#B6A3AC" text-anchor="end">
     <text x="106" y="212">Mon</text>
     <text x="106" y="250">Wed</text>
@@ -428,6 +428,7 @@
     <rect class="hm-c" style="animation-delay:1.294s" x="1106" y="220" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 29 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8424" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.322s" x="1106" y="239" width="15" height="15" rx="3.5" fill="#451126"><title>2 contributions · 30 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8447" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
     <rect class="hm-c" style="animation-delay:1.351s" x="1106" y="258" width="15" height="15" rx="3.5" fill="#451126"><title>1 contribution · 31 Dec 2026</title><animate attributeName="fill" values="#451126;#1C0C15" keyTimes="0;0.8470" calcMode="discrete" dur="23.96s" begin="2.4s" repeatCount="indefinite"/></rect>
+    <rect class="hm-c" style="animation-delay:1.380s" x="1106" y="277" width="15" height="15" rx="3.5" fill="#1C0C15"><title>0 contributions · 1 Jan 2027</title></rect>
   </g>
 
   <g class="hm-motion">
